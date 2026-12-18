@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://tutumtetwa.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&duration=3000&pause=900&color=00FFAA&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Tutu+%F0%9F%91%8B;CS+%40+Truman+State+%E2%80%94+graduating+Dec+2026;I+build+code+that+works+and+wows." alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&duration=3000&pause=900&color=00FFAA&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Tutu+%F0%9F%91%8B;CS+%40+Truman+State+%E2%80%94+graduating+May+2027;I+build+code+that+works+and+wows." alt="Typing intro"/>
   </a>
 </p>
 
@@ -27,7 +27,8 @@
 
 ```yaml
 name:       Tutu Mtetwa
-school:     Truman State University, B.S. Computer Science (Dec 2026)
+school:     Truman State University, B.S. Computer Science (expected May 2027)
+experience: Software Engineering Intern @ LinkedIn (summer 2026): OAuth 2.0 Jira integration, encrypted token store
 community:  ColorStack · NSBE · 2x Google G-SWEP mentee
 focus:      backend systems, full-stack products, applied AI, automation
 shipped:    12+ projects live: web, iOS and ML
@@ -118,7 +119,7 @@ I build software that feels intuitive and solves real problems, from scripting t
     </td>
     <td width="50%" valign="top">
       <h3>🗓 Office Hours Platform</h3>
-      Full-stack booking app with student, instructor and admin roles, waitlists with automatic notifications, and JWT auth.<br/><br/>
+      Full-stack booking app built with a teammate: student, instructor and admin roles, waitlists and JWT auth. I owned auth, email verification, the waitlist and deployment; a partial unique index prevents double-booking, with Jest + Supertest in CI.<br/><br/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
       <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/><br/><br/>
@@ -128,10 +129,10 @@ I build software that feels intuitive and solves real problems, from scripting t
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 NoteGrid</h3>
-      AI study-notes app: upload a PDF/DOCX or paste text and get a DistilBART summary, sentiment analysis, text-to-speech audio and PDF/TXT export.<br/><br/>
+      Study-notes service: upload a PDF/DOCX or paste text and get the key sentences (TextRank), key terms, tone, text-to-speech and PDF/TXT export. Rebuilt after a PyTorch model ran out of memory on a 512 MB server; summaries now take about 20 ms.<br/><br/>
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/><br/><br/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/><br/><br/>
       <a href="https://notegrid.live">🔗 Live</a> · <a href="https://github.com/tutumtetwa/notegrid">💻 Code</a>
     </td>
     <td width="50%" valign="top">
@@ -164,7 +165,7 @@ I build software that feels intuitive and solves real problems, from scripting t
   <tr>
     <td width="50%" valign="top">
       <h3>🛡 VERDICT</h3>
-      Phishing and SMS-scam detector: a TF-IDF + Naive Bayes classifier combined with link expansion, geo-lookup, homoglyph and burner-number forensics. SSRF- and XSS-hardened.<br/><br/>
+      Phishing and SMS-scam detector built with a teammate: a calibrated linear SVM on character n-gram TF-IDF (spam recall 78% → 96% at 99.3% precision) plus link, homoglyph and sender forensics. SSRF-safe link expansion, tested in CI.<br/><br/>
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B"/><br/><br/>
